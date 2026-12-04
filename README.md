@@ -1,2 +1,4 @@
-# .github-profile
-Description of the Pecube-Community
+# Pecube-Community
+
+## Repositories
+ - PecubeGUI-Doc
