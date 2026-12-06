@@ -26,6 +26,18 @@ We welcome:
 
 Please use the repository **Issues** and **Discussions** sections whenever appropriate.
 
+## Community Discussions
+
+The [Pecube-Community Discussions](https://github.com/orgs/Pecube-Community/discussions) space is for conversations that can benefit the community across projects, rather than a specific code change or repository task. It can be used to:
+
+- Ask questions about using Pecube and its associated tools, and share workflows, examples, and scientific applications.
+- Discuss scientific methods, modeling approaches, reproducibility, and interpretation.
+- Propose ideas or explore possible improvements before they are ready to become a specific feature request.
+- Find collaborators, welcome contributors, and coordinate work that spans multiple repositories.
+- Share relevant community news, events, and announcements.
+
+Choose the closest available discussion category and include enough context for others to respond. For a confirmed bug or a concrete task tied to one repository, open an **Issue** in that repository; use a **Pull Request** to propose code or documentation changes.
+
 ## For Developers
 
 Researchers, students, and software developers interested in contributing to Pecube or its associated tools are invited to join the **Developers** team.
