@@ -7,9 +7,9 @@ This organization has been established to foster collaborative development of th
 
 ## Repositories
 
-- PecubeGUI-Doc
-- PecubeGUI
-- Pecube
+- Pecube: 3D thermo-kinematic software
+- PecubeGUI: Graphical User Interface for Pecube
+- PecubeGUI-Doc: Online documentation for PecubeGUI
 
 ## For Users
 
