@@ -52,23 +52,8 @@ Before starting a significant development effort:
 
 ## Development Workflow
 
-To maintain a stable and reliable code base, contributors are requested to follow these guidelines:
+Each repository has a CONTRIBUTING section next to the README.md. We invite developers and users to read this section to know more about how to contribute to the repository. 
 
-- Never commit directly to the `main` branch.
-- Create a dedicated feature or bug-fix branch for all developments.
-- Use meaningful branch names.
-- Submit changes through Pull Requests.
-- Request review from other developers whenever possible.
-- Keep Pull Requests focused on a single topic.
-- Ensure that the code compiles and passes all available tests before submission.
-
-Typical workflow:
-
-1. Create a branch from `main`
-2. Implement and test your changes
-3. Open a Pull Request
-4. Address review comments
-5. Merge after approval
 
 ## Code Quality and Documentation
 
